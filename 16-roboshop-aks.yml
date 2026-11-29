@@ -297,6 +297,7 @@ metadata:
 data:
   MYSQL_HOST : mysql-dev.kaldevops14.online
   MYSQL_USER : catalogue
+  MYSQL_PASSWORD : RoboShop@1
   MYSQL_ROOT_PASSWORD : RoboShop@1
   MYSQL_DATABASE : catalogue
   PORT : "8002"
@@ -352,6 +353,7 @@ metadata:
 data:
   MYSQL_HOST : mysql-dev.kaldevops14.online
   MYSQL_USER : ratings
+  MYSQL_PASSWORD : RoboShop@1
   MYSQL_ROOT_PASSWORD : RoboShop@1
   MYSQL_DATABASE : ratings
   PORT : "8006"
