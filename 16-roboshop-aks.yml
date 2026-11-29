@@ -319,6 +319,7 @@ data:
   DB_HOST : mysql-dev.kaldevops14.online
   DB_USER : shipping
   DB_PASS : RoboShop@1
+  MYSQL_ROOT_PASSWORD : RoboShop@1
   PORT : "8004"
 ---
 apiVersion: v1
