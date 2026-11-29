@@ -18,7 +18,7 @@ spec:
       - name: roboshop-frontend
         image: kaldevops14.azurecr.io/roboshop-frontend
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
@@ -55,7 +55,7 @@ spec:
           - configMapRef:
               name: roboshop-cart
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
@@ -92,7 +92,7 @@ spec:
           - configMapRef:
               name: roboshop-catalogue
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
@@ -130,7 +130,7 @@ spec:
           - configMapRef:
               name: roboshop-orders
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
@@ -168,7 +168,7 @@ spec:
           - configMapRef:
               name: roboshop-payment
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
@@ -206,7 +206,7 @@ spec:
           - configMapRef:
               name: roboshop-ratings
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
@@ -244,7 +244,7 @@ spec:
           - configMapRef:
               name: roboshop-shipping
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
@@ -282,7 +282,7 @@ spec:
           - configMapRef:
               name: roboshop-user
       imagePullSecrets:
-      - name: regcred
+      - name: acr
 ---
 apiVersion: v1
 kind: Service
