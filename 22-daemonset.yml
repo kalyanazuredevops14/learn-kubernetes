@@ -14,4 +14,4 @@ spec:
       containers:
         - name: agent
           image: kaldevops14.azurecr.io/delay-nginx
-          command: ["bash", "-c", "while true; do echo $(date) $(hostname); sleep 30; done"]
+          command: ["bash", "-c", "while true; do echo $(date) $HOSTNAME; sleep 30; done"]
