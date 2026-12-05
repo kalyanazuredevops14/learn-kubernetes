@@ -63,12 +63,12 @@ metadata:
 spec:
   containers:
   - name: nginx
-    image: nginx
+    image: kaldevops14.azurecr.io/delay-nginx
     imagePullPolicy: Always
     startupProbe:
       tcpSocket:
         port: 80
-      initialDelaySeconds: 15
+      initialDelaySeconds: 31
       periodSeconds: 10
       failureThreshold: 10
     readinessProbe:
