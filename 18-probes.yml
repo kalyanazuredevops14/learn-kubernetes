@@ -17,6 +17,7 @@ spec:
   containers:
   - name: redhat
     image: redhat/ubi10:latest
+    command: ["sleep", "infinity"]
 ---
 apiVersion: v1
 kind: Pod
@@ -52,7 +53,7 @@ spec:
     livenessProbe:
       tcpSocket:
         port: 80
-      initialDelaySeconds: 115
+      initialDelaySeconds: 70
       periodSeconds: 5
       failureThreshold: 3
 ---
@@ -68,19 +69,16 @@ spec:
     startupProbe:
       tcpSocket:
         port: 80
-      initialDelaySeconds: 31
+      initialDelaySeconds: 10
       periodSeconds: 10
       failureThreshold: 10
     readinessProbe:
       tcpSocket:
         port: 80
-      initialDelaySeconds: 15
       periodSeconds: 3
       failureThreshold: 3
     livenessProbe:
       tcpSocket:
         port: 80
-      initialDelaySeconds: 30
       periodSeconds: 3
       failureThreshold: 3
-
